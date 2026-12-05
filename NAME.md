@@ -1,3 +1,3 @@
 # Name the Group Chat
 
-The Judge, the Jury & the Guy Who Wrote 'k'
+Appeals Court: Me vs. The Judge AI (And The Jury Is Also AI)
